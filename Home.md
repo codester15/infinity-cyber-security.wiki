@@ -1,4 +1,4 @@
-#Welcome to the infinity-cyber-security wiki!
+# Welcome to the infinity-cyber-security wiki!
 
 1.to use our products you must first install python on your device WARNING! the web version does not work if you would like a web version of anything please send me an email at jaxoreilly@outlook.com also might not work on mobile try it out then if work open feature request and if not open bug
 
